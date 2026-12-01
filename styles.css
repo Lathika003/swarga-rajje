@@ -209,3 +209,12 @@ html{scroll-behavior:smooth}
   .hero-note{left:8vw;bottom:30px}
   .hero-index{right:8vw}
 }
+/* Keep all decorative marks as deterministic vector icons, never emoji glyphs. */
+.arrow-icon{display:inline-flex;align-items:center;justify-content:center;vertical-align:middle}
+.arrow-icon svg,.inline-arrow{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.arrow-icon svg{margin-left:10px}
+.inline-arrow{margin-left:8px;vertical-align:middle}
+.whatsapp-arrow svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.feature-icon svg,.location-icon svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.map-pin svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.map-visual-mark svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;transform:rotate(45deg)}
