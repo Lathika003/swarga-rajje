@@ -3,98 +3,430 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#20392f">
-  <meta name="description" content="Stay close to traditional Sri Lankan village life at Swarga Rajje, near Tissamaharama.">
-  <title>Swarga Rajje — A village stay in Tissamaharama</title>
+  <meta name="theme-color" content="#172019">
+  <meta name="description" content="Swarga Rajje is a traditional Sri Lankan mud-hut village stay in Siyambalagaswala, Yoda Kandiya near Tissamaharama. Home-cooked meals, wetland boat trips, and lantern-lit nights.">
+  <title>Swarga Rajje — Village Stay in Tissamaharama</title>
+  <link rel="icon" type="image/jpeg" href="swarga%20rajjje%20logo.jpg">
+  <link rel="apple-touch-icon" href="swarga%20rajjje%20logo.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="site-header">
+  <header class="site-header" id="site-header">
     <a class="brand" href="#home" aria-label="Swarga Rajje home">
-      <img src="swarga%20rajjje%20logo.jpg" alt="Swarga Rajje logo">
-      <span>Swarga Rajje<small>VILLAGE STAY · TISSAMAHARAMA</small></span>
+      <img class="brand-logo" src="swarga%20rajjje%20logo.jpg" alt="Swarga Rajje logo" width="52" height="52">
+      <span class="brand-text">
+        <strong>Swarga Rajje</strong>
+        <small>Tissamaharama</small>
+      </span>
     </a>
-    <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><span></span><span></span></button>
+
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation">
+      <span></span>
+      <span></span>
+    </button>
+
     <nav id="site-nav" class="nav-links" aria-label="Main navigation">
-      <a href="#experience">The experience</a><a href="#stay">Your stay</a><a href="#location">Find us</a>
-      <a class="nav-book" href="tel:+94773487743">Call to plan your stay <span class="arrow-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+      <a href="#experience">Experience</a>
+      <a href="#amenities">Village life</a>
+      <a href="#stay">The stay</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#location">Location</a>
+      <a class="nav-cta" href="tel:+94773487743">Book a visit</a>
     </nav>
   </header>
 
   <main id="home">
-    <section class="hero">
-      <div class="hero-image photo-placeholder" role="img" aria-label="Thatched village accommodation at Swarga Rajje"></div>
-      <div class="hero-shade"></div>
-      <div class="hero-copy">
-        <p class="eyebrow"><span></span> A slower kind of getaway</p>
-        <h1>Come closer<br>to village life.</h1>
-        <p class="hero-intro">If you want to feel traditional Sri Lankan village living, keep your ego away and let’s meet.</p>
-        <a class="button button-light" href="tel:+94773487743">Plan your visit <span class="arrow-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+    <section class="hero" aria-label="Swarga Rajje village stay">
+      <div class="hero-media" role="img" aria-label="Thatched mud hut lit by warm hanging lamps at sunset at Swarga Rajje"></div>
+      <div class="hero-overlay"></div>
+      <div class="container hero-inner">
+        <p class="eyebrow">Siyambalagaswala &middot; Yoda Kandiya, Tissamaharama</p>
+        <h1>Traditional village life,<br>lived as it is.</h1>
+        <p class="hero-lead">If you want to feel genuine Sri Lankan rural living, keep your ego away and let’s meet. Mud huts, clay-pot meals, quiet wetlands, and warm nights under the trees.</p>
+        <div class="hero-actions">
+          <a class="btn btn-light" href="tel:+94773487743">
+            Call to plan your visit
+            <svg class="icon-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </a>
+          <a class="btn btn-ghost-light" href="https://wa.me/94773487743?text=Hello%20Swarga%20Rajje%2C%20I%27d%20like%20to%20plan%20a%20visit." target="_blank" rel="noreferrer">
+            WhatsApp us
+          </a>
+        </div>
       </div>
-      <div class="hero-note"><span class="note-line"></span><span>78MM+PF, Siyambalagaswala<br>Yoda Kandiya, Sri Lanka</span></div>
-      <div class="hero-index">06°15' N&nbsp; 81°17' E</div>
+      <div class="hero-bar container">
+        <span>78MM+PF, Siyambalagaswala, Yoda Kandiya 82600</span>
+        <span class="hero-bar-divider" aria-hidden="true"></span>
+        <span>Open daily &middot; Call ahead</span>
+      </div>
     </section>
 
-    <section class="intro section-wrap" id="experience">
-      <div class="section-label"><span>01</span> THE FEELING</div>
-      <div class="intro-body"><h2>Trade the rush<br>for <em>real life.</em></h2>
-        <div class="intro-text"><p>At Swarga Rajje, the days follow a gentler rhythm. Settle into the warmth of a Sri Lankan village, share a meal, and make room for the moments that don’t need a schedule.</p><a class="text-link" href="#stay">Get to know the stay <span class="arrow-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></div>
-      </div>
-      <div class="experience-grid">
-        <article class="experience-card experience-wide"><div class="card-photo photo-placeholder" role="img" aria-label="Outdoor seating under the trees at Swarga Rajje"></div><span class="card-number">01 / 03</span><div class="card-caption"><span>01</span><h3>Open-air days</h3><p>Fresh air, green views, and space to slow down.</p></div></article>
-        <article class="experience-card experience-small"><div class="card-photo photo-placeholder" role="img" aria-label="Traditional Sri Lankan food served at Swarga Rajje"></div><span class="card-number">02 / 03</span><div class="card-caption"><span>02</span><h3>Local flavours</h3><p>Good food is best when it’s shared.</p></div></article>
-        <article class="experience-card experience-small"><div class="card-photo photo-placeholder" role="img" aria-label="A boat trip through the nearby wetlands"></div><span class="card-number">03 / 03</span><div class="card-caption"><span>03</span><h3>Village rhythms</h3><p>Find your own pace in the countryside.</p></div></article>
+    <section class="section intro" id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="kicker">The experience</p>
+            <h2>Unrushed days in the southern countryside.</h2>
+          </div>
+          <p class="section-desc">Set between dry-zone trees and quiet tanks near Tissamaharama, Swarga Rajje welcomes travellers, families, and groups for traditional meals, day visits, and overnight village stays.</p>
+        </div>
+
+        <div class="experience-grid">
+          <article class="experience-card reveal">
+            <div class="media-frame media-landscape">
+              <img src="images/799278290_1086383600607626_8266010259158440696_n.png" alt="Outdoor dining table lit by warm lamps under trees at night" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>Evenings under the trees</h3>
+              <p>Lantern-lit outdoor dining, acoustic music, and long conversations beneath dark countryside skies.</p>
+            </div>
+          </article>
+
+          <article class="experience-card reveal">
+            <div class="media-frame media-landscape">
+              <img src="images/615836240_793383173766183_2074344474511139072_n.jpg" alt="Traditional Sri Lankan curries served in clay pots with woven reed covers" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>From the village kitchen</h3>
+              <p>Clay-pot curries, pittu, string hoppers, and morning kola kenda served on handwoven reed mats.</p>
+            </div>
+          </article>
+
+          <article class="experience-card reveal">
+            <div class="media-frame media-landscape">
+              <img src="images/864303578_1033978156373349_7080324426214634036_n.jpg" alt="Guests enjoying a calm boat ride with red umbrellas across the local lake" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>Out on the water</h3>
+              <p>Slow boat rides across nearby wetlands where birds gather and the surrounding fields stay quiet.</p>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
-    <section class="amenities-section section-wrap" id="amenities" aria-labelledby="amenities-title">
-      <div class="amenities-heading"><div><div class="section-label"><span>02</span> MORE TO EXPERIENCE</div><h2 id="amenities-title">A stay that brings<br><em>you closer.</em></h2></div><p>Nature, local experiences, and the little comforts that make it easy to settle in.</p></div>
-      <div class="amenities-grid">
-        <article class="amenity-card"><span class="amenity-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M7 39h34M11 39V20h26v19M8 20l16-12 16 12M17 26h5v5h-5zM27 26h5v5h-5zM20 39V33h8v6M4 16l4-3m36 3-4-3"/></svg></span><div><h3>Chena experiences</h3><p>Experience authentic village life.</p></div></article>
-        <article class="amenity-card"><span class="amenity-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M7 35c8-1 12-8 14-20 8 8 15 10 21 9-4 10-12 16-22 15M12 39c6-8 11-14 18-20M25 14l-1-6 5 3 6-2-2 6"/></svg></span><div><h3>Birdwatching</h3><p>Discover the remarkable birdlife around you.</p></div></article>
-        <article class="amenity-card"><span class="amenity-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 41V22m0 9c-9 0-14-5-14-13 9 0 14 5 14 13Zm0-5c0-9 5-14 14-14 0 9-5 14-14 14ZM12 39h24"/></svg></span><div><h3>Garden-to-plate cooking</h3><p>Pick vegetables from the garden and enjoy them at the table.</p></div></article>
-        <article class="amenity-card"><span class="amenity-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 30h32l-3-13H11L8 30Zm4 0v8m24-8v8M8 38h32M15 17l3-7h12l3 7M15 35h5m8 0h5"/></svg></span><div><h3>Parking</h3><p>Convenient on-site parking for guests.</p></div></article>
-        <article class="amenity-card"><span class="amenity-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 18a23 23 0 0 1 32 0M13 24a16 16 0 0 1 22 0m-16 6a8 8 0 0 1 10 0m-5 8h.02"/></svg></span><div><h3>Free Wi-Fi</h3><p>Stay connected during your stay.</p></div></article>
-        <article class="amenity-card"><span class="amenity-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M20 9v23a7 7 0 1 1-5-6.7V14l20-5v23a7 7 0 1 1-5-6.7V12l-10 2"/></svg></span><div><h3>Music</h3><p>Enjoy good vibes in a natural setting.</p></div></article>
-        <article class="amenity-card"><span class="amenity-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="25" cy="8" r="3"/><path d="m22 15 7 3 4 7m-10-10-5 8-7 3m12-9-1 10 8 5m-8-15-4 10-2 9m4-18 9-2m-12 8 9 5 7-1"/></svg></span><div><h3>Outdoor sports</h3><p>Get outside for a little fun and adventure.</p></div></article>
-        <article class="amenity-card"><span class="amenity-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="7" y="12" width="34" height="24" rx="6"/><path d="m21 19 10 5-10 5z"/></svg></span><div><h3>More from EGO</h3><p>Explore the EGO website and YouTube channel.</p></div></article>
+    <section class="section section-tinted" id="amenities" aria-labelledby="amenities-title">
+      <div class="container amenities-layout">
+        <div class="amenities-intro reveal">
+          <p class="kicker">Around the village</p>
+          <h2 id="amenities-title">Simple comforts, rooted in place.</h2>
+          <p class="section-desc">No resort theatrics—just honest Sri Lankan hospitality, fresh meals from the land, and the quiet essentials that make it easy to stay a while.</p>
+          <a class="text-link" href="#location">
+            Plan your visit
+            <svg class="icon-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </a>
+        </div>
+
+        <div class="amenities-ledger reveal">
+          <div class="ledger-group">
+            <p class="ledger-label">On the grounds &amp; nearby</p>
+            <ul class="ledger-list">
+              <li class="ledger-row icon-hut">
+                <span class="ledger-icon" aria-hidden="true">
+                  <svg viewBox="0 0 32 32">
+                    <circle class="accent-part hut-sun" cx="23.5" cy="8.5" r="3.5"/>
+                    <path class="main-part" d="M7.5 14.8 16 8.2l8.5 6.6V26a1.5 1.5 0 0 1-1.5 1.5h-4.3v-6.3a2.7 2.7 0 0 0-5.4 0v6.3H9A1.5 1.5 0 0 1 7.5 26V14.8Z"/>
+                    <path class="accent-part roof" d="M16 4.8 3.8 14.2a1.4 1.4 0 0 0 .9 2.5h1.5L16 9.2l9.8 7.5h1.5a1.4 1.4 0 0 0 .9-2.5L16 4.8Z"/>
+                    <rect class="glow-part" x="14.2" y="20" width="3.6" height="7.5" rx="1.8"/>
+                  </svg>
+                </span>
+                <h3>Chena village life</h3>
+                <p>Mud-brick architecture, open earth verandas, and daily rural routines around the compound.</p>
+              </li>
+              <li class="ledger-row icon-boat">
+                <span class="ledger-icon" aria-hidden="true">
+                  <svg viewBox="0 0 32 32">
+                    <path class="accent-part hull" d="M16 5.5 24 17h-8V5.5Z"/>
+                    <path class="main-part hull" d="M14.5 9.5v7.5H8.8l5.7-7.5Z"/>
+                    <path class="main-part hull" d="M4.2 18.8h23.6a1 1 0 0 1 .9 1.4c-1.2 2.4-2.8 3.6-5.2 3.6H8.5c-2.4 0-4-1.2-5.2-3.6a1 1 0 0 1 .9-1.4Z"/>
+                    <path class="accent-part wave-1" d="M3 26.2c1.8 0 2.2-1.4 4-1.4s2.2 1.4 4 1.4 2.2-1.4 4-1.4 2.2 1.4 4 1.4 2.2-1.4 4-1.4 2.2 1.4 4 1.4a1.2 1.2 0 1 1 0 2.4c-1.9 0-2.7-.8-4-.8s-2.1.8-4 .8-2.7-.8-4-.8-2.1.8-4 .8-2.7-.8-4-.8-2.1.8-4 .8a1.2 1.2 0 1 1 0-2.4Z"/>
+                  </svg>
+                </span>
+                <h3>Boat &amp; safari trips</h3>
+                <p>Calm wetland boat rides and local jeep excursions around Tissamaharama arranged on request.</p>
+              </li>
+              <li class="ledger-row icon-bird">
+                <span class="ledger-icon" aria-hidden="true">
+                  <svg viewBox="0 0 32 32">
+                    <circle class="accent-part hut-sun" cx="11" cy="11.5" r="5"/>
+                    <path class="main-part wing" d="M27.8 13.8c-2.6-.3-4.6.4-6.3 1.7-1.6-2.4-4-4-7.2-4.6.9 2.2.8 4.4-.2 6.4 2.6-.1 4.8.7 6.5 2.4 1.4-2.4 3.8-4.3 7.2-5.9Z"/>
+                    <path class="main-part wing-2" d="M21.2 21.8c-2.1-.4-3.7.1-5 1.1-1.3-1.8-3.2-3.1-5.6-3.6.7 1.8.6 3.5-.3 5.1 2-.1 3.7.6 5.1 1.9 1.1-1.9 3-3.3 5.8-4.5Z"/>
+                    <circle class="glow-part" cx="24" cy="14.5" r="1"/>
+                  </svg>
+                </span>
+                <h3>Birdwatching</h3>
+                <p>Early walks through dry-zone scrubland and quiet tank edges rich with local birdlife.</p>
+              </li>
+              <li class="ledger-row icon-lantern">
+                <span class="ledger-icon" aria-hidden="true">
+                  <svg viewBox="0 0 32 32">
+                    <circle class="glow-part lantern-halo" cx="16" cy="17.5" r="8.5"/>
+                    <path class="main-part" d="M12.2 8.5a3.8 3.8 0 0 1 7.6 0v1.3h-2.1V8.5a1.7 1.7 0 0 0-3.4 0v1.3h-2.1V8.5Z"/>
+                    <rect class="main-part" x="9.5" y="9.2" width="13" height="2.8" rx="1.4"/>
+                    <path class="main-part" d="M10.2 12.2h11.6l1.7 12.2a1.4 1.4 0 0 1-1.4 1.6H9.9a1.4 1.4 0 0 1-1.4-1.6l1.7-12.2Zm3.1 2.2-1 8.4h7.4l-1-8.4h-5.4Z" fill-rule="evenodd"/>
+                    <rect class="main-part" x="7.5" y="25.2" width="17" height="2.8" rx="1.4"/>
+                    <path class="accent-part flame" d="M16 14.3c1.8 2.1 2.7 3.6 2.7 5a2.7 2.7 0 0 1-5.4 0c0-1.4.9-2.9 2.7-5Z"/>
+                  </svg>
+                </span>
+                <h3>Evenings &amp; outdoor play</h3>
+                <p>Lantern-lit music after sunset, with open ground for casual games and family time.</p>
+              </li>
+            </ul>
+          </div>
+
+          <div class="ledger-group">
+            <p class="ledger-label">Kitchen &amp; essentials</p>
+            <ul class="ledger-list">
+              <li class="ledger-row icon-leaf">
+                <span class="ledger-icon" aria-hidden="true">
+                  <svg viewBox="0 0 32 32">
+                    <g class="leaf-sway">
+                      <path class="main-part" d="M14.7 14.5h2.6v12h-2.6z"/>
+                      <path class="main-part" d="M15.8 20.5C9.4 20.5 5 16.7 5 9.8c6.9 0 10.8 3.9 10.8 10.7Z"/>
+                      <path class="accent-part" d="M16.2 16.8c0-6.8 3.9-10.7 10.8-10.7 0 6.9-4.4 10.7-10.8 10.7Z"/>
+                    </g>
+                    <rect class="main-part" x="9.5" y="25.2" width="13" height="2.8" rx="1.4"/>
+                  </svg>
+                </span>
+                <h3>Garden-to-plate meals</h3>
+                <p>Seasonal vegetables harvested nearby and cooked daily in clay pots over open warmth.</p>
+              </li>
+              <li class="ledger-row icon-parking">
+                <span class="ledger-icon" aria-hidden="true">
+                  <svg viewBox="0 0 32 32">
+                    <g class="car-glide">
+                      <path class="main-part" d="M9.6 7.8h12.8c1 0 1.9.6 2.3 1.5l1.9 4.5H5.4l1.9-4.5c.4-.9 1.3-1.5 2.3-1.5Zm1.1 2.4-1.1 2.7h12.8l-1.1-2.7H10.7Z" fill-rule="evenodd"/>
+                      <path class="main-part" d="M4 15.8a2.2 2.2 0 0 1 2.2-2.2h19.6a2.2 2.2 0 0 1 2.2 2.2v5.9a1.8 1.8 0 0 1-1.8 1.8H5.8A1.8 1.8 0 0 1 4 21.7v-5.9Z"/>
+                      <rect class="main-part" x="6" y="22.8" width="4.4" height="3.8" rx="1.6"/>
+                      <rect class="main-part" x="21.6" y="22.8" width="4.4" height="3.8" rx="1.6"/>
+                      <circle class="accent-part car-light" cx="9.2" cy="18.6" r="2"/>
+                      <circle class="accent-part car-light" cx="22.8" cy="18.6" r="2"/>
+                    </g>
+                  </svg>
+                </span>
+                <h3>On-site parking</h3>
+                <p>Complimentary private parking directly inside the village compound.</p>
+              </li>
+              <li class="ledger-row icon-wifi">
+                <span class="ledger-icon" aria-hidden="true">
+                  <svg viewBox="0 0 32 32">
+                    <path class="main-part wifi-bar arc-3" d="M16 7.2c-4.7 0-9.1 1.8-12.5 5a1.9 1.9 0 0 0 2.6 2.7A14 14 0 0 1 16 11c3.8 0 7.3 1.4 9.9 3.9a1.9 1.9 0 0 0 2.6-2.7 18.2 18.2 0 0 0-12.5-5Z"/>
+                    <path class="main-part wifi-bar arc-2" d="M16 13c-3.2 0-6.2 1.2-8.5 3.4a1.85 1.85 0 0 0 2.6 2.6A8.5 8.5 0 0 1 16 16.7c2.3 0 4.4.9 5.9 2.3a1.85 1.85 0 0 0 2.6-2.6A12.2 12.2 0 0 0 16 13Z"/>
+                    <path class="accent-part wifi-bar arc-1" d="M16 18.8c-1.8 0-3.4.7-4.6 1.9a1.8 1.8 0 0 0 2.5 2.5 3.1 3.1 0 0 1 4.2 0 1.8 1.8 0 0 0 2.5-2.5 6.4 6.4 0 0 0-4.6-1.9Z"/>
+                    <circle class="accent-part wifi-dot" cx="16" cy="25.6" r="2.3"/>
+                  </svg>
+                </span>
+                <h3>Free Wi-Fi</h3>
+                <p>Reliable connection in the common areas whenever you need to check in.</p>
+              </li>
+            </ul>
+          </div>
+        </div>
       </div>
-      <p class="amenities-note">More than a stay—it’s a feeling. <span>Come to explore, relax, and reconnect with nature.</span></p>
     </section>
 
     <section class="stay-section" id="stay">
-      <div class="stay-image photo-placeholder" role="img" aria-label="A welcoming view inside the thatched accommodation"></div>
-      <div class="stay-content"><div class="section-label"><span>03</span> MAKE YOURSELF AT HOME</div><h2>Room for a<br><em>different</em> kind<br>of trip.</h2><p>Come for a meal, spend the afternoon outdoors, or stay a little longer. Swarga Rajje welcomes you to experience the area in a more personal way.</p>
-        <ul class="feature-list"><li><span class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"/></svg></span><span><strong>Outdoor seating</strong><small>Take your time in the open air.</small></span></li><li><span class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 11 9-8 9 8M5 10v11h14V10M9 21v-7h6v7"/></svg></span><span><strong>Dine in</strong><small>Enjoy the easy pleasure of a meal here.</small></span></li><li><span class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 8.8c0 5.1-8.8 11-8.8 11s-8.8-5.9-8.8-11A4.8 4.8 0 0 1 12 6.1a4.8 4.8 0 0 1 8.8 2.7Z"/></svg></span><span><strong>Made for slowing down</strong><small>A relaxed setting for your Sri Lankan getaway.</small></span></li></ul>
-        <a class="button button-dark" href="tel:+94773487743">Ask about a visit <span class="arrow-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a><small class="stay-footnote">Call us directly to check availability and arrange your visit.</small>
+      <div class="stay-media">
+        <img src="images/865082102_1033977266373438_8613768110140611360_n.jpg" alt="Inside the thatched mud-brick sleeping hall lined with beds, mosquito nets, and a wooden bookshelf" loading="lazy">
+      </div>
+      <div class="stay-content reveal">
+        <p class="kicker">The stay</p>
+        <h2>Simple rooms built from earth and timber.</h2>
+        <p>Rest inside our open thatched mud-brick hall lined with mosquito-netted beds and a quiet reading shelf. Come with friends or family for an overnight stay, or stop by for a cooked meal and an afternoon outdoors.</p>
+
+        <ul class="stay-list">
+          <li>
+            <strong>Thatched mud-brick hall</strong>
+            <span>Cool natural walls, mosquito nets, and a small bookshelf.</span>
+          </li>
+          <li>
+            <strong>Shared dining &amp; afternoon tea</strong>
+            <span>Traditional breakfast, clay-pot lunch, and herbal kola kenda.</span>
+          </li>
+          <li>
+            <strong>Day visits or overnights</strong>
+            <span>Flexible bookings arranged directly by phone or WhatsApp.</span>
+          </li>
+        </ul>
+
+        <div class="stay-actions">
+          <a class="btn btn-dark" href="tel:+94773487743">
+            Ask about availability
+            <svg class="icon-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </a>
+          <small>Speak with us directly to plan meals, rooms, or group visits.</small>
+        </div>
       </div>
     </section>
 
-    <section class="gallery-section section-wrap" aria-labelledby="gallery-title"><div class="gallery-heading"><div><div class="section-label"><span>04</span> A GLIMPSE AROUND</div><h2 id="gallery-title">Little moments,<br><em>lived simply.</em></h2></div><p>From slow meals to time out on the water, see what a day here could feel like.</p></div><div class="gallery-grid">
-      <figure class="gallery-item gallery-tall"><img src="images/497963836_600053689765800_503480890362510221_n.jpg" alt="Small boats in a quiet green wetland" loading="lazy"><figcaption>On the water</figcaption></figure>
-      <figure class="gallery-item"><img src="images/549302060_700781296359705_4466702210052385251_n.jpg" alt="Open-air dining space beneath a thatched roof" loading="lazy"><figcaption>Gather around</figcaption></figure>
-      <figure class="gallery-item"><img src="images/616015524_793383110432856_3037164602414382391_n.jpg" alt="A traditional Sri Lankan meal served on a plate" loading="lazy"><figcaption>Local flavours</figcaption></figure>
-      <figure class="gallery-item"><img src="images/862228589_1094671533348934_8663964101027924782_n.png" alt="Elephants cooling off in the water" loading="lazy"><figcaption>Wild neighbours</figcaption></figure>
-      <figure class="gallery-item"><img src="images/799278290_1086383600607626_8266010259158440696_n.png" alt="Outdoor seating beneath trees at night" loading="lazy"><figcaption>Evenings outdoors</figcaption></figure>
-      <figure class="gallery-item"><img src="images/867795522_1033978853039946_6328957647998428202_n.jpg" alt="A meal and tea arranged at an outdoor table" loading="lazy"><figcaption>A table waiting</figcaption></figure>
-      <figure class="gallery-item"><img src="images/864303578_1033978156373349_7080324426214634036_n.jpg" alt="Visitors taking a boat ride on the lake" loading="lazy"><figcaption>Take the long way</figcaption></figure>
-      <figure class="gallery-item"><img src="images/615836240_793383173766183_2074344474511139072_n.jpg" alt="A serving of Sri Lankan curry" loading="lazy"><figcaption>Made to share</figcaption></figure>
-    </div></section>
+    <section class="section" id="gallery" aria-labelledby="gallery-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="kicker">Gallery</p>
+            <h2 id="gallery-title">Moments around Swarga Rajje.</h2>
+          </div>
+          <p class="section-desc">Real snapshots from our guests, kitchen, wetlands, and nearby wildlife. Click any photograph to view it full screen.</p>
+        </div>
 
-    <section class="quote-section"><span class="quote-mark">“</span><blockquote>Keep your ego away<br>and let’s meet.</blockquote><p>THE SWARGA RAJJE WAY</p><div class="quote-seal">S<br><span>R</span></div></section>
+        <div class="gallery-grid" id="gallery-grid">
+          <button class="gallery-item gallery-feature reveal" type="button" data-caption="Wild elephants cooling off in the nearby lake">
+            <img src="images/862228589_1094671533348934_8663964101027924782_n.png" alt="Wild elephants cooling off in the water" loading="lazy">
+            <span class="gallery-caption">Wild neighbours</span>
+          </button>
 
-    <section class="visit-section section-wrap" id="location">
-      <div class="visit-copy"><div class="section-label"><span>05</span> YOUR WAY HERE</div><h2>Find your way<br><em>to the village.</em></h2><p>We’re in Siyambalagaswala, near Yoda Kandiya in Tissamaharama. Call ahead and we’ll help you plan your visit.</p>
-        <div class="location-details" aria-label="Contact and location details"><div class="location-row"><span class="location-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span><strong>Address</strong><small>78MM+PF, Siyambalagaswala,<br>Yoda Kandiya 82600, Sri Lanka</small></span></div><div class="location-row"><span class="location-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span><strong>Opening hours</strong><small>Open daily · Call ahead to confirm availability</small></span></div></div>
-        <div class="visit-actions"><a class="button button-dark visit-primary" href="tel:+94773487743">Plan your visit <span class="arrow-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a><div class="visit-secondary"><a class="phone-link" href="tel:+94773487743">+94 77 348 7743</a><a class="text-link" href="https://maps.app.goo.gl/4vEFDV9zbrUarFF76" target="_blank" rel="noreferrer">Open directions in Google Maps <span class="arrow-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></div><a class="whatsapp-button" href="https://wa.me/94773487743?text=Hello%20Swarga%20Rajje%2C%20I%27d%20like%20to%20plan%20a%20visit." target="_blank" rel="noreferrer"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.04 3C8.88 3 3.06 8.78 3.06 15.9c0 2.28.6 4.5 1.75 6.47L3 29l6.84-1.78a13.1 13.1 0 0 0 6.2 1.57h.01C23.2 28.79 29 23 29 15.9 29 8.78 23.2 3 16.04 3Zm0 23.57h-.01c-1.9 0-3.77-.51-5.4-1.47l-.39-.23-4.06 1.06 1.08-3.93-.25-.4a10.7 10.7 0 0 1-1.65-5.7c0-5.9 4.8-10.69 10.7-10.69 2.86 0 5.54 1.11 7.56 3.14a10.6 10.6 0 0 1 3.13 7.55c0 5.9-4.8 10.67-10.71 10.67Zm5.88-8c-.32-.16-1.9-.94-2.2-1.05-.3-.11-.51-.16-.72.16-.22.32-.83 1.05-1.01 1.27-.19.21-.37.24-.69.08-.32-.16-1.36-.5-2.59-1.59-.96-.85-1.6-1.9-1.79-2.22-.18-.32-.02-.5.14-.66.14-.14.32-.37.48-.55.16-.18.21-.32.32-.53.1-.22.05-.4-.03-.56-.08-.16-.72-1.72-.99-2.36-.26-.62-.52-.54-.72-.55h-.62c-.21 0-.55.08-.84.4-.29.32-1.1 1.08-1.1 2.64s1.13 3.07 1.29 3.28c.16.21 2.23 3.4 5.4 4.77.75.32 1.34.52 1.8.66.75.24 1.44.2 1.98.12.6-.09 1.9-.78 2.17-1.53.27-.76.27-1.41.19-1.54-.08-.14-.29-.22-.61-.38Z"/></svg><span>Chat on WhatsApp</span><span class="whatsapp-arrow" aria-hidden="true"><svg class="inline-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></div></div>
-      <div class="map-card"><div class="map-top"><span>YOUR DESTINATION</span><span class="map-pin" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg></span></div><div class="map-visual" aria-hidden="true"><div class="map-visual-copy"><span class="map-visual-kicker">SOUTHERN PROVINCE · SRI LANKA</span><strong>Swarga Rajje</strong><span>Siyambalagaswala, Yoda Kandiya</span></div><div class="map-visual-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg></div><div class="map-visual-route"></div></div><div class="map-address"><span><strong>78MM+PF, Siyambalagaswala</strong><small>Yoda Kandiya 82600, Sri Lanka</small></span><a href="https://maps.app.goo.gl/4vEFDV9zbrUarFF76" target="_blank" rel="noreferrer" aria-label="Open directions in Google Maps"><svg class="inline-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div><a class="map-directions" href="https://maps.app.goo.gl/4vEFDV9zbrUarFF76" target="_blank" rel="noreferrer">Get directions <span class="arrow-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></div>
+          <button class="gallery-item reveal" type="button" data-caption="Morning kola kenda served with wild flowers and jaggery">
+            <img src="images/599116803_767087399729094_4011274836911362906_n.jpg" alt="Cups of traditional green kola kenda porridge with jaggery" loading="lazy">
+            <span class="gallery-caption">Morning kola kenda</span>
+          </button>
+
+          <button class="gallery-item reveal" type="button" data-caption="Afternoon tea and sweets in the shade of the garden trees">
+            <img src="images/867795522_1033978853039946_6328957647998428202_n.jpg" alt="White teapot, sweets, and bowl of yellow flowers at an outdoor table" loading="lazy">
+            <span class="gallery-caption">Afternoon tea</span>
+          </button>
+
+          <button class="gallery-item reveal" type="button" data-caption="Fresh string hoppers, pittu, and pol sambol on a woven mat">
+            <img src="images/616015524_793383110432856_3037164602414382391_n.jpg" alt="Plate of string hoppers, pittu, and sambol" loading="lazy">
+            <span class="gallery-caption">Village breakfast</span>
+          </button>
+
+          <button class="gallery-item reveal" type="button" data-caption="Guests gathered around lanterns after sunset">
+            <img src="images/498600236_602083829562786_7323309292914663604_n.jpg" alt="Guests seated together around a lantern-lit table at night" loading="lazy">
+            <span class="gallery-caption">Lantern-lit evenings</span>
+          </button>
+
+          <button class="gallery-item reveal" type="button" data-caption="Traditional canoes waiting by the quiet green wetlands">
+            <img src="images/497963836_600053689765800_503480890362510221_n.jpg" alt="Two blue canoes resting in green wetland water" loading="lazy">
+            <span class="gallery-caption">Quiet wetlands</span>
+          </button>
+
+          <button class="gallery-item reveal" type="button" data-caption="Open-top safari vehicle travelling through the trees near Tissamaharama">
+            <img src="images/497921104_602083422896160_8105338898386924416_n.jpg" alt="Guests riding an open-top safari jeep through golden-hour trees" loading="lazy">
+            <span class="gallery-caption">Local safaris</span>
+          </button>
+
+          <button class="gallery-item gallery-wide reveal" type="button" data-caption="Open-air thatched veranda looking out toward the surrounding trees">
+            <img src="images/549302060_700781296359705_4466702210052385251_n.jpg" alt="Open-air thatched seating area overlooking trees and open fields" loading="lazy">
+            <span class="gallery-caption">The open veranda</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="quote-band" aria-label="Brand philosophy">
+      <div class="container quote-inner reveal">
+        <blockquote>“Keep your ego away and let’s meet.”</blockquote>
+        <p>Swarga Rajje &middot; Siyambalagaswala, Yoda Kandiya</p>
+      </div>
+    </section>
+
+    <section class="section" id="location">
+      <div class="container visit-grid">
+        <div class="visit-copy reveal">
+          <p class="kicker">Location &amp; contact</p>
+          <h2>Find your way to the village.</h2>
+          <p>We are located in Siyambalagaswala, near Yoda Kandiya in Tissamaharama. Reach out ahead of time so we can share exact arrival notes and prepare for your visit.</p>
+
+          <dl class="info-list">
+            <div>
+              <dt>Address</dt>
+              <dd>78MM+PF, Siyambalagaswala, Yoda Kandiya 82600, Sri Lanka</dd>
+            </div>
+            <div>
+              <dt>Phone</dt>
+              <dd><a href="tel:+94773487743">+94 77 348 7743</a></dd>
+            </div>
+            <div>
+              <dt>Opening hours</dt>
+              <dd>Open daily &middot; Call ahead to confirm availability</dd>
+            </div>
+          </dl>
+
+          <div class="visit-actions">
+            <a class="btn btn-dark" href="tel:+94773487743">
+              Call +94 77 348 7743
+              <svg class="icon-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            </a>
+            <a class="btn btn-outline" href="https://wa.me/94773487743?text=Hello%20Swarga%20Rajje%2C%20I%27d%20like%20to%20plan%20a%20visit." target="_blank" rel="noreferrer">
+              <svg class="icon-whatsapp" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 3a8.9 8.9 0 0 0-7.68 13.4L3 21l4.74-1.24A8.9 8.9 0 1 0 12.04 3Zm0 16.3a7.3 7.3 0 0 1-3.73-1.02l-.27-.16-2.81.74.75-2.74-.18-.28a7.34 7.34 0 1 1 6.24 3.46Zm4.02-5.48c-.22-.11-1.3-.64-1.5-.72-.2-.07-.35-.11-.5.11-.14.22-.57.72-.7.86-.13.15-.26.17-.48.06-.22-.11-.93-.34-1.77-1.1a6.6 6.6 0 0 1-1.22-1.52c-.13-.22-.01-.34.1-.45l.33-.38c.11-.13.14-.22.22-.37.07-.15.04-.28-.02-.39-.05-.11-.5-1.2-.68-1.64-.18-.43-.36-.37-.5-.38h-.42c-.15 0-.39.06-.59.28-.2.22-.77.75-.77 1.83 0 1.08.79 2.13.9 2.28.11.15 1.55 2.37 3.76 3.32.53.23.94.36 1.26.46.53.17 1.01.14 1.39.09.42-.06 1.3-.53 1.48-1.04.18-.51.18-.95.13-1.04-.06-.09-.2-.15-.42-.26Z"/></svg>
+              WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <div class="map-card reveal">
+          <div class="map-frame">
+            <iframe
+              title="Map showing Swarga Rajje in Siyambalagaswala, Yoda Kandiya"
+              src="https://maps.google.com/maps?q=78MM%2BPF+Yoda+Kandiya+Sri+Lanka&t=&z=14&ie=UTF8&iwloc=&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <div class="map-meta">
+            <div>
+              <strong>78MM+PF, Siyambalagaswala</strong>
+              <span>Yoda Kandiya 82600, Sri Lanka</span>
+            </div>
+            <a class="text-link" href="https://maps.app.goo.gl/4vEFDV9zbrUarFF76" target="_blank" rel="noreferrer">
+              Open in Google Maps
+              <svg class="icon-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
     </section>
   </main>
-  <footer class="site-footer"><a class="footer-brand" href="#home">Swarga Rajje<span>VILLAGE STAY · SRI LANKA</span></a><span class="footer-note">Come as you are. Leave a little slower.</span><a class="footer-call" href="tel:+94773487743">+94 77 348 7743 <svg class="inline-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a><span class="copyright">© 2026 SWARGA RAJJE</span></footer>
-  <a class="back-to-top" href="#home" aria-label="Back to top" title="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 14 6-6 6 6"/></svg></a>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img class="footer-logo" src="swarga%20rajjje%20logo.jpg" alt="Swarga Rajje logo" width="44" height="44">
+        <div>
+          <strong>Swarga Rajje</strong>
+          <span>Siyambalagaswala &middot; Yoda Kandiya &middot; Tissamaharama</span>
+        </div>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#experience">Experience</a>
+        <a href="#amenities">Village life</a>
+        <a href="#stay">The stay</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#location">Location</a>
+      </nav>
+
+      <a class="footer-phone" href="tel:+94773487743">+94 77 348 7743</a>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; 2026 Swarga Rajje</span>
+      <span>Open daily &middot; Advance calls appreciated</span>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Photo preview">
+    <button class="lightbox-close" type="button" aria-label="Close photo preview">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+    <button class="lightbox-nav lightbox-prev" type="button" aria-label="Previous photo">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg>
+    </button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-img" src="" alt="">
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+    <button class="lightbox-nav lightbox-next" type="button" aria-label="Next photo">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+    </button>
+  </dialog>
+
+  <a class="back-to-top" href="#home" aria-label="Back to top" title="Back to top">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 14 6-6 6 6"/></svg>
+  </a>
+
   <script src="script.js"></script>
 </body>
 </html>

@@ -1,60 +1,123 @@
+const header = document.querySelector('#site-header');
 const menuButton = document.querySelector('.menu-toggle');
 const nav = document.querySelector('#site-nav');
 const backToTop = document.querySelector('.back-to-top');
 
+// Mobile navigation
+const setMenuOpen = (isOpen) => {
+  menuButton.setAttribute('aria-expanded', String(isOpen));
+  menuButton.setAttribute('aria-label', isOpen ? 'Close navigation' : 'Open navigation');
+  nav.classList.toggle('open', isOpen);
+};
+
 menuButton.addEventListener('click', () => {
   const isOpen = menuButton.getAttribute('aria-expanded') === 'true';
-  menuButton.setAttribute('aria-expanded', String(!isOpen));
-  menuButton.setAttribute('aria-label', isOpen ? 'Open navigation' : 'Close navigation');
-  nav.classList.toggle('open', !isOpen);
+  setMenuOpen(!isOpen);
 });
 
-nav.addEventListener('click', event => {
+nav.addEventListener('click', (event) => {
   if (event.target.closest('a')) {
-    menuButton.setAttribute('aria-expanded', 'false');
-    menuButton.setAttribute('aria-label', 'Open navigation');
-    nav.classList.remove('open');
+    setMenuOpen(false);
   }
 });
 
-document.addEventListener('keydown', event => {
+document.addEventListener('keydown', (event) => {
   if (event.key === 'Escape' && nav.classList.contains('open')) {
-    menuButton.setAttribute('aria-expanded', 'false');
-    menuButton.setAttribute('aria-label', 'Open navigation');
-    nav.classList.remove('open');
+    setMenuOpen(false);
     menuButton.focus();
   }
 });
 
-const updateBackToTop = () => {
-  backToTop.classList.toggle('is-visible', window.scrollY > 420);
+// Sticky header state & back-to-top button
+const updateScrollUI = () => {
+  const y = window.scrollY;
+  header.classList.toggle('is-scrolled', y > 24);
+  backToTop.classList.toggle('is-visible', y > 480);
 };
-window.addEventListener('scroll', updateBackToTop, { passive: true });
-updateBackToTop();
 
-// Reveal content as it enters the viewport, while keeping the first screen immediate.
-const revealItems = document.querySelectorAll(
-  '.intro > *, .experience-card, .amenities-heading, .amenity-card, .amenities-note, .stay-content > *, .gallery-heading, .gallery-item, .quote-section > *, .visit-copy > *, .map-card, .site-footer > *'
-);
+window.addEventListener('scroll', updateScrollUI, { passive: true });
+updateScrollUI();
 
-revealItems.forEach((item, index) => {
-  item.classList.add('reveal-on-scroll');
-  item.style.setProperty('--reveal-order', index % 5);
-});
+// Calm viewport reveal
+const revealItems = document.querySelectorAll('.reveal');
+const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
-
-if ('IntersectionObserver' in window && !motionPreference.matches) {
-  const revealObserver = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
+if ('IntersectionObserver' in window && !prefersReducedMotion) {
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
       if (entry.isIntersecting) {
         entry.target.classList.add('is-visible');
-        revealObserver.unobserve(entry.target);
+        observer.unobserve(entry.target);
       }
     });
-  }, { threshold: 0.12, rootMargin: '0px 0px -36px 0px' });
+  }, { threshold: 0.12, rootMargin: '0px 0px -30px 0px' });
 
-  revealItems.forEach(item => revealObserver.observe(item));
+  revealItems.forEach((el) => observer.observe(el));
 } else {
-  revealItems.forEach(item => item.classList.add('is-visible'));
+  revealItems.forEach((el) => el.classList.add('is-visible'));
 }
+
+// Gallery lightbox
+const galleryItems = Array.from(document.querySelectorAll('#gallery-grid .gallery-item'));
+const lightbox = document.querySelector('#lightbox');
+const lightboxImg = document.querySelector('#lightbox-img');
+const lightboxCaption = document.querySelector('#lightbox-caption');
+const btnClose = lightbox.querySelector('.lightbox-close');
+const btnPrev = lightbox.querySelector('.lightbox-prev');
+const btnNext = lightbox.querySelector('.lightbox-next');
+
+let currentIndex = 0;
+
+const showSlide = (index) => {
+  currentIndex = (index + galleryItems.length) % galleryItems.length;
+  const item = galleryItems[currentIndex];
+  const img = item.querySelector('img');
+  lightboxImg.src = img.currentSrc || img.src;
+  lightboxImg.alt = img.alt;
+  lightboxCaption.textContent = item.dataset.caption || img.alt;
+};
+
+const openLightbox = (index) => {
+  showSlide(index);
+  if (typeof lightbox.showModal === 'function') {
+    lightbox.showModal();
+  } else {
+    lightbox.setAttribute('open', '');
+  }
+  document.body.style.overflow = 'hidden';
+};
+
+const closeLightbox = () => {
+  if (typeof lightbox.close === 'function') {
+    lightbox.close();
+  } else {
+    lightbox.removeAttribute('open');
+  }
+  document.body.style.overflow = '';
+  galleryItems[currentIndex]?.focus();
+};
+
+galleryItems.forEach((item, index) => {
+  item.addEventListener('click', () => openLightbox(index));
+});
+
+btnClose.addEventListener('click', closeLightbox);
+btnPrev.addEventListener('click', () => showSlide(currentIndex - 1));
+btnNext.addEventListener('click', () => showSlide(currentIndex + 1));
+
+lightbox.addEventListener('click', (event) => {
+  if (event.target === lightbox) {
+    closeLightbox();
+  }
+});
+
+lightbox.addEventListener('cancel', () => {
+  document.body.style.overflow = '';
+});
+
+document.addEventListener('keydown', (event) => {
+  if (!lightbox.open) return;
+  if (event.key === 'ArrowLeft') showSlide(currentIndex - 1);
+  if (event.key === 'ArrowRight') showSlide(currentIndex + 1);
+  if (event.key === 'Escape' && typeof lightbox.close !== 'function') closeLightbox();
+});
