@@ -1,0 +1,5 @@
+# Crawlers read this file at the host root, outside the GitHub Pages project path.
+User-agent: *
+Allow: /
+
+Sitemap: https://lathika003.github.io/swarga-rajje/sitemap.xml
